@@ -1,0 +1,31 @@
+{
+    "geode": "5.4.1",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "yourname.claudehack",
+    "name": "ClaudeHack",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Mod menu: CPS counter, FPS counter, practice noclip.",
+    "settings": {
+        "cps-calculation": {
+            "name": "CPS Calculation",
+            "description": "Real-Time counts clicks from the last second. Per Second updates once a second. Applies when you next enter a level.",
+            "type": "string",
+            "default": "Real-Time",
+            "one-of": [
+                "Real-Time",
+                "Per Second"
+            ]
+        },
+        "reset-per-attempt": {
+            "name": "Reset Max and Total Each Attempt",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
